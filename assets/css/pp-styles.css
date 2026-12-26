@@ -1,0 +1,245 @@
+/* =========================
+   Base Styles
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+    color: #333; /* Dark gray for better readability */
+}
+
+html, body {
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* =========================
+   Typography Overrides
+========================= */
+#our-story,
+#our-story * {
+    font-family: 'Baloo Thambi 2', 'Catamaran', 'Noto Sans Tamil', sans-serif !important;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+    transition: background-color 0.3s ease-in-out;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.logo-img {
+    height: 48px;
+}
+@media (max-width: 992px) {
+    .logo-img {
+        height: 40px;
+    }
+}
+
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease-in-out;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: var(--bs-primary) !important;
+}
+
+.dropdown-menu {
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border: none;
+}
+.dropdown-item {
+    font-weight: 500;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+.dropdown-item:hover {
+    background-color: var(--bs-primary-bg-subtle);
+    color: var(--bs-primary);
+}
+
+/* Navbar line */
+.navbar-line {
+    height: 5px;
+    width: 100%;
+    background: linear-gradient(to right, orange, darkorange);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar mobile adjustments */
+@media (max-width: 992px) {
+    .navbar-toggler {
+        margin-top: 5px;
+        padding: 0.25rem 0.5rem;
+    }
+    .navbar-nav .nav-link {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+    .navbar .container {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    position: relative;
+}
+.hero-section h1 {
+    font-size: calc(1.8rem + 2.5vw);
+    font-weight: 700;
+}
+.hero-section .lead {
+    font-size: calc(1rem + 0.5vw);
+    font-weight: 300;
+}
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+}
+
+/* =========================
+   Cards & Services
+========================= */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+.service-card .fs-1 {
+    font-size: 3rem !important;
+}
+
+.gradient-card {
+    position: relative;
+    border-radius: 15px;
+    padding: 2px;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c, #ffb347, #ffdd00, #00c6ff, #0072ff);
+    background-size: 400% 400%;
+    animation: gradientFlow 8s ease infinite;
+}
+.gradient-card .card-inner {
+    background: #fff;
+    border-radius: 13px;
+    height: 100%;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =========================
+   Gallery
+========================= */
+.gallery-card img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 220px;
+    object-fit: cover;
+}
+.gallery-card img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   About Section
+========================= */
+#about-snippet img {
+    transition: transform 0.3s ease;
+}
+#about-snippet img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   Call to Action
+========================= */
+.cta-section {
+    background-color: #343a40;
+}
+.cta-section .btn-light {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+.cta-section .btn-light:hover {
+    background-color: var(--bs-primary);
+    color: white !important;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   Testimonials
+========================= */
+#testimonials .carousel-control-prev-icon,
+#testimonials .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 15px;
+    background-size: 60% 60%;
+}
+.testimonial-card {
+    border: 1px solid #e9ecef;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer {
+    background-color: #212529;
+}
+.footer h5 {
+    color: #fff;
+}
+.footer .hover-primary:hover {
+    color: var(--bs-primary) !important;
+    text-decoration: none;
+}
+
+/* =========================
+   Utility
+========================= */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+.btn-mobile-gap {
+    margin-top: 8px !important;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes animate-fade-in-up {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+    animation: animate-fade-in-up 0.8s ease-out forwards;
+}
+
+@keyframes animate-zoom-in {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+.animate-zoom-in {
+    animation: animate-zoom-in 0.7s ease-out forwards;
+    animation-delay: 0.3s;
+}
